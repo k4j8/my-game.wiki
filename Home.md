@@ -1,15 +1,15 @@
-The following lists ideas that can be incorporated into the game.
+The following lists ideas that can be incorporated into the game. Any games preceding a hyphen were an inspiration for that idea.
 
 ## MVG (minimum viable game)
 ### Fundamentals
-Maze craze, Pac-Man - enemies in a maze  
-Super meat boy - fast restart and fast pace  
+Maze Craze, Pac-Man - enemies in a maze  
+Super Meat Boy - fast restart and fast pace  
 Sly Cooper - hide from enemies under tables or around a short corner, menu sound effects  
 Metal Gear - stealth by moving around objects  
 N Game - enemies that move faster when they see you  
 ### Potential new elements
 Maze elements: doors or conveyors that function as both a way for you to progress or block enemies, keys and locks, teleports, weapons, bombs that break down walls, spotlights, swords that keep enemies at bay in one direction, tunnels  
-Lovers - visual powerups  
+Lovers in a Dangerous Spacetime - visual power-ups  
 Overcooked - control multiple heroes with one controller or make co-op  
 Control multiple heroes is an upgrade; death results in backtracking to rescue  
 Breath of the Wild - open world with exit available from start  

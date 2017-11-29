@@ -9,8 +9,7 @@
 ☑Install Godot  
 ☑Apply GNU General Public License  
 ☑Upload to GitHub and create issues for development goals  
-☐Move Google Doc outline to GitHub README or GitHub project board  
-☐After MVP complete, ask friends if interested in helping, create medium in addition to Git issue tracker (such as Discord) to discuss and share ideas  
+☑Move Google Doc outline to GitHub wiki
 
 ### 0.2 First level/area
 
@@ -23,6 +22,7 @@
 
 ### 1.0 Launch
 #### Support goals
+☐Create name for game
 ☐Create distributable for Windows  
 ☐Create distributable for Linux  
 ☐Port to Android  

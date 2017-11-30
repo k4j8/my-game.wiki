@@ -1,6 +1,8 @@
 The following lists ideas that can be incorporated into the game. Any games preceding a hyphen were an inspiration for that idea.
 
 ## MVG (minimum viable game)
+Player-controlled "hero" moves through a maze-like environment to reach the exit tile while avoiding enemies that move about the maze.
+
 ### Fundamentals
 Maze Craze, Pac-Man - enemies in a maze  
 Super Meat Boy - fast restart and fast pace  

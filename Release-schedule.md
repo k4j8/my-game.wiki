@@ -2,7 +2,7 @@
 ☑Hero moves in 4 directions  
 ☑Create tilemap  
 ☑Add walls within box that hero cannot move through  
-☐Hero must stop within grid square  
+☑Hero must stop within grid square  
 ☐Add stationary enemy that triggers reset  
 ☐Make enemy move without going through walls  
 #### Support goals

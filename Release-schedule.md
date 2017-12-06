@@ -1,4 +1,4 @@
-### 0.1 MVP
+### 0.1 MVG (minimum viable game)
 - [x] Hero moves in 4 directions
 - [x] Create tilemap
 - [x] Add walls within box that hero cannot move through

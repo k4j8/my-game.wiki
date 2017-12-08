@@ -4,7 +4,7 @@
 - [x] Add walls within box that hero cannot move through
 - [x] Hero must stop within grid square
 - [ ] Add stationary enemy that triggers reset
-- [ ] Make enemy move without going through walls
+- [x] Make enemy move without going through walls
 #### Support goals
 - [x] Install Godot
 - [x] Apply GNU General Public License

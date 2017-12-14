@@ -1,3 +1,5 @@
+To create a release, download the most recent 64-bit Windows installer from https://godotengine.org/download to the `game` folder, compress the game folder as a .zip file, and then upload the .zip file as a binary with the release.
+
 ### 0.1.0 MVG (minimum viable game)
 - [x] Hero moves in 4 directions
 - [x] Create tilemap
@@ -14,7 +16,7 @@
 ### 0.2.0 First level/area
 
 ### 0.3.0 Full scope additions
-- [ ] Pause game
+- [x] Pause game
 - [ ] Gamepad support
 - [ ] Features
 

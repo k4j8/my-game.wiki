@@ -13,12 +13,22 @@ To create a release, download the most recent 64-bit Windows installer from http
 - [x] Upload to GitHub and create issues for development goals
 - [x] Move Google Doc outline to GitHub wiki
 
-### 0.2.0 First level/area
+### 0.2.0 Game fundamentals
 
-### 0.3.0 Full scope additions
+- [ ] More enemy types
+  - [x] Right-seeking
+  - [x] Random
+  - [ ] Follower
+  - [ ] Patrol
 - [x] Pause game
-- [ ] Gamepad support
-- [ ] Features
+- [x] Sound effects
+- [x] Music
+- [x] Gamepad support
+
+### 0.3.0 Additional content
+- [ ] Second hero with rescue opportunity upon death
+- [ ] Abilities
+- [ ] Buttons and doors
 
 ### 0.4.0 Additional levels
 

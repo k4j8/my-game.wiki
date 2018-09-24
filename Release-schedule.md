@@ -24,13 +24,16 @@ To create a release, download the most recent 64-bit Windows installer from http
 - [x] Sound effects
 - [x] Music
 - [x] Gamepad support
-
-### 0.3.0 Additional content
 - [x] Second hero with rescue opportunity upon death
+
+### 0.3.0 Upgrade to Godot 3
+- [ ] Godot 3.0
+
+### 0.4.0 Additional content
 - [ ] Abilities
 - [ ] Buttons and doors
 
-### 0.4.0 Additional levels
+### 0.5.0 Additional levels
 
 ### 1.0.0 Launch
 #### Support goals

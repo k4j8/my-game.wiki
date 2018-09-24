@@ -27,7 +27,7 @@ Vertical maze with jumping
 Sound effects  
 Music  
 ### Potential new elements
-Determine penalty for both heroes dying
-More maze elements or more creative ones, especially if they work with the theme
-Thematic element for entire game, possibly dragons, dungeons, and towers or a prison break
-Randomly generated levels, parts of levels, or objectives within the level
+Determine penalty for both heroes dying  
+More maze elements or more creative ones, especially if they work with the theme  
+Thematic element for entire game, possibly dragons, dungeons, and towers or a prison break  
+Randomly generated levels, parts of levels, or objectives within the level  

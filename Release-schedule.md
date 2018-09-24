@@ -26,7 +26,7 @@ To create a release, download the most recent 64-bit Windows installer from http
 - [x] Gamepad support
 
 ### 0.3.0 Additional content
-- [ ] Second hero with rescue opportunity upon death
+- [x] Second hero with rescue opportunity upon death
 - [ ] Abilities
 - [ ] Buttons and doors
 

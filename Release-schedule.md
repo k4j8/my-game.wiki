@@ -34,10 +34,12 @@ To create a release, download the most recent 64-bit Windows installer from http
 - [ ] Buttons and doors
 
 ### 0.5.0 Additional levels
+- [ ] Additional levels
 
 ### 1.0.0 Launch
 #### Support goals
 - [ ] Create name for game
-- [ ] Create distributable for Windows
-- [ ] Create distributable for Linux
+- [ ] Create distributables for Windows, Mac, and Linux
+
+### 1.1.1 Support Android
 - [ ] Port to Android

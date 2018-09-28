@@ -18,7 +18,7 @@ To create a release, download the most recent 64-bit Windows installer from http
 - [ ] More enemy types
   - [x] Right-seeking
   - [x] Random
-  - [ ] Follower
+  - [x] Follower
   - [ ] Patrol
 - [x] Pause game
 - [x] Sound effects

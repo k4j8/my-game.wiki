@@ -15,11 +15,11 @@ To create a release, download the most recent 64-bit Windows installer from http
 
 ### 0.2.0 Game fundamentals
 
-- [ ] More enemy types
+- [x] More enemy types
   - [x] Right-seeking
   - [x] Random
   - [x] Follower
-  - [ ] Patrol
+  - [x] Patrol
 - [x] Pause game
 - [x] Sound effects
 - [x] Music
@@ -32,6 +32,7 @@ To create a release, download the most recent 64-bit Windows installer from http
 ### 0.4.0 Additional content
 - [ ] Abilities
 - [ ] Buttons and doors
+- [ ] Enemies calculate paths while moving
 
 ### 0.5.0 Additional levels
 - [ ] Additional levels
